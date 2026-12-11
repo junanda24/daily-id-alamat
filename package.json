@@ -1,0 +1,49 @@
+{
+  "author": "Junan",
+  "bin": {
+    "id-alamat": "./bin/cli.cjs"
+  },
+  "description": "Parser, formatter, dan validator alamat Indonesia: jalan, RT/RW, kelurahan, kecamatan, kota/kabupaten, provinsi, dan kode pos \u2014 zero dependency, CJS + ESM + CLI.",
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": {
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs",
+      "types": "./src/index.d.ts"
+    }
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://github.com/junanda24/daily-id-alamat",
+  "keywords": [
+    "indonesia",
+    "alamat",
+    "address",
+    "parser",
+    "kode-pos",
+    "postal-code",
+    "provinsi",
+    "rt-rw",
+    "kelurahan",
+    "kecamatan"
+  ],
+  "license": "MIT",
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "name": "id-alamat",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/junanda24/daily-id-alamat.git"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.cjs\""
+  },
+  "types": "./src/index.d.ts",
+  "version": "1.0.0"
+}
